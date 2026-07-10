@@ -1,0 +1,42 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 16px;
+}
+a{
+    text-decoration: none;
+}
+
+
+.header-container{
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.links{
+    
+}
+
+
+.footer{
+    background-color: #1f2937;
+    color: white;
+}
