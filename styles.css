@@ -66,7 +66,7 @@ a{
 }
 
 h1{
-    font-size: 55px;
+    font-size: 48px;
     color: #f9faf8;
     font-weight:900;
     margin-bottom: 0;
@@ -98,9 +98,10 @@ button{
     background-color: #3882f6;
     color: #f9faf8;
     border: none;
-    padding: 3px 20px;
-    border-radius: 5px;
-    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 8px;
+    font-weight: 900;
+    font-size: large;
     align-self: flex-start;
 }
 .footer{
