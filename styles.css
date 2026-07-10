@@ -30,7 +30,11 @@ a{
     color: white;
     display: flex;
     flex-direction: column;
-    padding: 16px 64px;
+    padding-left: 330px;
+    padding-right: 330px;
+    padding-bottom: 100px;
+    padding-top: 20px;
+    min-width: 100vh;
 }
 .header{
     display: flex;
@@ -45,7 +49,7 @@ a{
     font-weight: bolder;
 }
 
-.links{
+.links,p{
     font-size: 18px;
     color: #e5e7eb;
 }
@@ -55,6 +59,7 @@ a{
 .header-content{
     display: flex;
     justify-content: space-between;
+    gap: 80px;
     font-weight: 400;
     margin: 0;
     padding: 0;
@@ -70,10 +75,16 @@ h1{
 }
 
 .img-placeholder{
+    display: flex;
     background-color: #62646e;
     color: #f9faf8;
-    text-align: center;
     border: none;
+    align-self: center;
+    width: 900px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    
 }
 
 button{
@@ -82,6 +93,7 @@ button{
     border: none;
     padding: 3px 20px;
     border-radius: 5px;
+    font-weight: bold;
 }
 .footer{
     background-color: #1f2937;
